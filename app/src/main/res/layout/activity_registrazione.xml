@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/background"
+    tools:context=".Registrazione">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/signin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="50dp"
+                android:layout_marginTop="40dp"
+                android:layout_marginEnd="50dp"
+                android:layout_marginBottom="50dp"
+                android:gravity="center"
+                android:text="Sign in"
+                android:textColor="@color/white"
+                android:textSize="35sp" />
+
+            <EditText
+                android:id="@+id/username"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/signin"
+                android:layout_marginTop="10dp"
+                android:background="#30ffffff"
+                android:drawableLeft="@drawable/ic_baseline_person_24"
+                android:hint="Username"
+                android:padding="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/username"
+                android:layout_marginTop="10dp"
+                android:background="#30ffffff"
+                android:drawableLeft="@drawable/ic_baseline_info_24"
+                android:hint="Password"
+                android:padding="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                android:inputType="textPassword" />
+
+            <EditText
+                android:id="@+id/password2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/password"
+                android:layout_marginTop="10dp"
+                android:background="#30ffffff"
+                android:drawableLeft="@drawable/ic_baseline_info_24"
+                android:hint="Confirm Password"
+                android:padding="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                android:inputType="textPassword" />
+
+            <EditText
+                android:id="@+id/citta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/password2"
+                android:layout_marginTop="10dp"
+                android:background="#30ffffff"
+                android:drawableLeft="@drawable/ic_baseline_location_on_24"
+                android:hint="Città"
+                android:padding="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white" />
+
+            <EditText
+                android:id="@+id/dataNascita"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/citta"
+                android:layout_marginTop="10dp"
+                android:background="#30ffffff"
+                android:drawableLeft="@drawable/ic_baseline_perm_contact_calendar_24"
+                android:hint="Data di nascita"
+                android:padding="20dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                android:inputType="none"
+                android:focusable="false"
+                android:clickable="true" />
+
+            <Button
+                android:id="@+id/Registratibtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/dataNascita"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="30dp"
+                android:text="Registrati"
+                app:backgroundTint="@color/teal_700" />
+
+            <TextView
+                android:id="@+id/giaRegistrato"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/Registratibtn"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:text="Sei già registrato?"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/teal_200"
+                android:onClick="startSecondActivity" />
+        </RelativeLayout>
+    </ScrollView>
+</RelativeLayout>

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bgHome"
+        >
+
+        <!-- Menu a scomparsa a sinistra -->
+        <FrameLayout
+            android:id="@+id/menuLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentStart="true"
+            android:background="@color/colorPrimary">
+
+            <!-- Dropdown menu -->
+            <Spinner
+                android:id="@+id/dropdownMenu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginTop="48dp"
+                android:visibility="gone">
+            </Spinner>
+        </FrameLayout>
+
+        <!-- Barra in alto con benvenuto al centro -->
+        <LinearLayout
+            android:id="@+id/topBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@color/colorPrimary">
+
+            <!-- Menu a scomparsa a sinistra -->
+            <ImageView
+                android:id="@+id/AccountIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_baseline_account_circle_24"
+                android:padding="12dp"/>
+
+            <!-- Logo -->
+
+            <!-- Testo di benvenuto al centro -->
+            <ImageView
+                android:id="@+id/logoImageView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="60dp"
+                android:padding="1dp"
+                android:src="@drawable/nome" />
+
+            <TextView
+                android:id="@+id/welcomeText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:textColor="@android:color/white"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <!-- Resto del layout -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_below="@id/topBar"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Sezione "Dove si butta?" e "Calendario di Raccolta" -->
+        <LinearLayout
+            android:id="@+id/sectionLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_below="@id/topBar">
+
+            <!-- Bottone "Dove si butta?" -->
+            <Button
+                android:id="@+id/btnDoveSiButta"
+                android:layout_width="0dp"
+                android:layout_height="200dp"
+                android:layout_weight="1"
+                android:text="Dove si butta?"
+                android:onClick="onDoveSiButtaClick"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="10dp"
+                android:backgroundTint="@color/bgDoveSiButta"
+
+                />
+
+            <!-- Bottone "Calendario di Raccolta" -->
+            <Button
+                android:id="@+id/btnCalendarioDiRaccolta"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="Calendario di Raccolta"
+                android:onClick="onCalendarioDiRaccoltaClick"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="10dp"
+                android:backgroundTint="@color/bgCalendario"
+                />
+        </LinearLayout>
+
+        <!-- Sezione "Scanner" -->
+        <LinearLayout
+            android:id="@+id/scannerSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_below="@id/sectionLayout"
+            android:layout_centerVertical="true"
+            android:gravity="center">
+
+            <!-- Bottone più grande per "Scanner" -->
+            <Button
+                android:id="@+id/btnScanner"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:text="Scanner"
+                android:onClick="onScannerClick"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="10dp"
+                android:backgroundTint="@color/bgScanner"
+                />
+        </LinearLayout>
+
+        <!-- Sezione "Segnalazioni" e "Raccolta ingombranti a domicilio" -->
+        <LinearLayout
+            android:id="@+id/bottomSectionLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_below="@id/scannerSection">
+
+            <!-- Bottone "Segnalazioni" -->
+            <Button
+                android:id="@+id/segnalazioniBtn"
+                android:layout_width="0dp"
+                android:layout_height="200dp"
+                android:layout_weight="1"
+                android:text="Segnalazioni"
+                android:onClick="onSegnalazioniClick"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="10dp"
+                android:backgroundTint="@color/bgSegnalazioni"
+                />
+
+            <!-- Bottone "Raccolta ingombranti a domicilio" -->
+            <Button
+                android:id="@+id/btnRaccoltaIngombrante"
+                android:layout_width="0dp"
+                android:layout_height="200dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="1dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginBottom="10dp"
+                android:layout_weight="1"
+                android:onClick="onRaccoltaIngombrantiClick"
+                android:text="Raccolta Ingombranti"
+                android:backgroundTint="@color/bgRaccoltaIngombranti"
+                />
+        </LinearLayout>
+    </RelativeLayout>
+</ScrollView>
+
+
