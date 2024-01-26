@@ -16,6 +16,10 @@
     <color name="bgSegnalazioni">#488154</color>
     <color name="bgRaccoltaIngombranti">#306d4e</color>
     <color name="gray">#DFE6E3</color>
+    <color name="blue">#3347B1</color>
+    <color name="yellow">#FFEB3B</color>
+    <color name="brown">#964B00</color>
+    <color name="red">#CF1313</color>
 
 
 </resources>

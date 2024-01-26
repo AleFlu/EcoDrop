@@ -31,14 +31,18 @@ public class Home extends AppCompatActivity {
         btnSegnalazioni.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                startActivity(new Intent(Home.this, Segnalazioni.class));
+                Intent intent = new Intent(Home.this, Segnalazioni.class);
+                intent.putExtra("utente", utente);
+                startActivity(intent);
             }
         });
 
         btnRaccoltaIngombrante.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                startActivity(new Intent(Home.this, RaccoltaIngombrante.class));
+                Intent intent = new Intent(Home.this, RaccoltaIngombrante.class);
+                intent.putExtra("utente", utente);
+                startActivity(intent);
             }
         });
 
@@ -46,7 +50,9 @@ public class Home extends AppCompatActivity {
         btnCalendario.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                startActivity(new Intent(Home.this, CalendarioRaccolta.class));
+                Intent intent = new Intent(Home.this, CalendarioRaccolta.class);
+                intent.putExtra("utente", utente);
+                startActivity(intent);
             }
         });
 
@@ -54,7 +60,9 @@ public class Home extends AppCompatActivity {
         btnDoveSiButta.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                startActivity(new Intent(Home.this, DoveSiButta.class));
+                Intent intent = new Intent(Home.this, DoveSiButta.class);
+                intent.putExtra("utente", utente);
+                startActivity(intent);
             }
         });
 
@@ -62,9 +70,9 @@ public class Home extends AppCompatActivity {
         btnScanner.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                // Mostra un messaggio quando il pulsante Scanner viene premuto
-                Toast.makeText(Home.this, "Rifiuto scannerizzato, da smaltire con raccolta differenziata", Toast.LENGTH_SHORT).show();
-
+                Intent intent = new Intent(Home.this, Scanner.class);
+                intent.putExtra("utente", utente);
+                startActivity(intent);
             }
         });
 

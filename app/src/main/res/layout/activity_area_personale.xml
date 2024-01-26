@@ -17,41 +17,62 @@
             android:layout_height="match_parent"
             android:orientation="vertical">
 
+            <Button
+                android:id="@+id/Home_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="start"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                android:text="Home"
+                android:textColor="@color/white"
+                app:backgroundTint="@color/teal_700"
+                />
+
             <ImageView
                 android:id="@+id/imageViewPlaceholder"
                 android:layout_width="150dp"
                 android:layout_height="150dp"
+                android:layout_gravity="center_horizontal"
                 android:layout_marginTop="30dp"
                 android:layout_marginBottom="8dp"
-                android:layout_gravity="center_horizontal"
                 android:src="@drawable/ic_baseline_account_circle_24" />
 
             <TextView
                 android:id="@+id/BenvenutoUsername"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
                 android:layout_marginTop="20dp"
                 android:layout_marginBottom="30dp"
-                android:layout_gravity="center_horizontal"
-                android:textColor="@color/bgHome"
                 android:text="Benvenuto"
+                android:textColor="@color/bgHome"
                 android:textSize="33sp" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
                 android:layout_marginTop="20dp"
                 android:text="I miei dati"
-                android:layout_marginStart="10dp"
                 android:textColor="@color/white"
                 android:textSize="25sp" />
+
+            <TextView
+                android:id="@+id/TextViewNome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="20dp"
+                android:textColor="@color/white"
+                android:textSize="20sp" />
 
             <TextView
                 android:id="@+id/TextViewCitta"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
                 android:layout_marginStart="10dp"
+                android:layout_marginTop="20dp"
                 android:textColor="@color/white"
                 android:textSize="20sp" />
 
@@ -59,36 +80,32 @@
                 android:id="@+id/TextViewDataNascita"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
                 android:layout_marginStart="10dp"
+                android:layout_marginTop="20dp"
                 android:textColor="@color/white"
                 android:textSize="20sp" />
 
-            <RelativeLayout
-                android:layout_width="match_parent"
+            <TextView
+                android:id="@+id/TextViewPassword"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
+                android:layout_centerVertical="true"
                 android:layout_marginStart="10dp"
-                android:orientation="horizontal">
+                android:layout_marginTop="20dp"
+                android:textColor="@color/white"
+                android:textSize="20sp" />
 
-                <TextView
-                    android:id="@+id/TextViewPassword"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_centerVertical="true"
-                    android:textColor="@color/white"
-                    android:textSize="20sp"
-                    />
-                <Button
-                    android:id="@+id/modifica_password_btn"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Modifica password"
-                    android:textColor="@color/white"
-                    app:backgroundTint="@color/avorio"
-                    android:textSize="10dp"
-                    />
-            </RelativeLayout>
+            <Button
+                android:id="@+id/modifica_password_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="20dp"
+                android:text="Modifica password"
+                android:textColor="@color/white"
+                android:textSize="10dp"
+                app:backgroundTint="@color/avorio" />
+
 
             <Button
                 android:id="@+id/logout_btn"
@@ -99,6 +116,9 @@
                 android:text="Logout"
                 android:textColor="@color/white"
                 app:backgroundTint="@color/teal_700" />
+
+
+
 
         </LinearLayout>
 
