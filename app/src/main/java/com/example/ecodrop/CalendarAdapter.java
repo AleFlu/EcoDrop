@@ -52,6 +52,9 @@ class CalendarAdapter extends RecyclerView.Adapter<CalendarViewHolder> {
                 case "plastica":
                     holder.colorView.setBackgroundColor(holder.itemView.getContext().getResources().getColor(R.color.blue));
                     break;
+                case "vetro":
+                    holder.colorView.setBackgroundColor(holder.itemView.getContext().getResources().getColor(R.color.bgSegnalazioni));
+                    break;
                 // Aggiungi altri casi per tipi di rifiuti aggiuntivi
                 default:
                     // Nasconde la View del colore se non c'è un tipo specifico

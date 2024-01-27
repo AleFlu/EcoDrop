@@ -103,7 +103,11 @@ public class ModificaPassword extends AppCompatActivity {
                 myApp.setListaUtenti(utenti);
 
                 Toast.makeText(ModificaPassword.this, "Password modificata con successo", Toast.LENGTH_SHORT).show();
-
+                // Avvia l'activity dell'Area Personale dopo aver confermato la modifica della password
+                Intent intent = new Intent(ModificaPassword.this, AreaPersonale.class);
+                intent.putExtra("utente", utente);
+                startActivity(intent);
+                finish();
             }
         });
 
@@ -112,6 +116,7 @@ public class ModificaPassword extends AppCompatActivity {
             public void onClick(View view) {
                 finish();
             }
+
         });
 
         // Controllo degli errori al cambio di focus degli EditText

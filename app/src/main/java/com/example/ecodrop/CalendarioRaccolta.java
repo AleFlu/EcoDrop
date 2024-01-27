@@ -82,6 +82,8 @@ public class CalendarioRaccolta extends AppCompatActivity implements CalendarAda
                 return "umido";
             case 2: // Martedì
                 return "secco";
+            case 3: // Mercoledì
+                return "vetro";
             case 4: // Giovedì
                 return "carta";
             case 5: // Venerdì
