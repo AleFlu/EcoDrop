@@ -69,20 +69,20 @@ public class DoveSiButta extends AppCompatActivity {
         String messaggio;
         int immagineRisorsa = 0;
 
-        if (ricerca.equals("carta")) {
-            messaggio = "Devi gettare la carta nella raccolta carta.";
+        if (ricerca.equals("pacco di pasta")) {
+            messaggio = "Il pacco di pasta viene smaltito nella raccolta carta";
             // immagineRisorsa = R.drawable.carta;
-        } else if (ricerca.equals("plastica")) {
-            messaggio = "Devi gettare la plastica nella raccolta plastica.";
+        } else if (ricerca.equals("busta di patatine")) {
+            messaggio = "La busta di patatine viene smaltita nella raccolta plastica";
             //immagineRisorsa = R.drawable.plastica;
-        } else if (ricerca.equals("secco")) {
-            messaggio = "Devi gettare i rifiuti secchi nella raccolta rifiuti secchi.";
+        } else if (ricerca.equals("spugna")) {
+            messaggio = "La spugna viene smaltita nella raccolta secco";
             //immagineRisorsa = R.drawable.secco;
-        } else if (ricerca.equals("vetro")) {
-            messaggio = "Devi gettare il vetro nella raccolta vetro.";
+        } else if (ricerca.equals("bottiglia di sugo")) {
+            messaggio = "La bottiglia di sugo viene smaltita nella raccolta vetro.";
             // immagineRisorsa = R.drawable.vetro;
-        } else if (ricerca.equals("umido")) {
-            messaggio = "Devi gettare i rifiuti umidi nella raccolta rifiuti umidi.";
+        } else if (ricerca.equals("verdura")) {
+            messaggio = "La verdura viene smaltita nella raccolta rifiuti umidi.";
             //immagineRisorsa = R.drawable.umido;
         } else {
             messaggio = "Rifiuto non trovato. Per favore, cerca un rifiuto valido.";
